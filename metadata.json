@@ -1,0 +1,5 @@
+{
+  "name": "Smart ToDo Master",
+  "description": "A high-performance task management application built with React, Tailwind CSS, and Supabase, featuring a clean UI and real-time feel.",
+  "requestFramePermissions": []
+}
